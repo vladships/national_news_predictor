@@ -1,0 +1,560 @@
+# Configuration for 50+ cities across the US
+
+cities:
+  # West Coast
+  - name: "San Francisco"
+    state: "CA"
+    sources:
+      - type: "newspaper"
+        name: "San Francisco Chronicle"
+        url: "https://www.sfchronicle.com"
+        rss: "https://www.sfchronicle.com/rss/"
+      - type: "reddit"
+        subreddit: "sanfrancisco"
+
+  - name: "Los Angeles"
+    state: "CA"
+    sources:
+      - type: "newspaper"
+        name: "Los Angeles Times"
+        url: "https://www.latimes.com"
+        rss: "https://www.latimes.com/rss2.0.xml"
+      - type: "reddit"
+        subreddit: "losangeles"
+
+  - name: "Seattle"
+    state: "WA"
+    sources:
+      - type: "newspaper"
+        name: "Seattle Times"
+        url: "https://www.seattletimes.com"
+        rss: "https://www.seattletimes.com/feed/"
+      - type: "reddit"
+        subreddit: "seattle"
+
+  - name: "Portland"
+    state: "OR"
+    sources:
+      - type: "newspaper"
+        name: "The Oregonian"
+        url: "https://www.oregonlive.com"
+        rss: "https://www.oregonlive.com/arc/outboundfeeds/rss/"
+      - type: "reddit"
+        subreddit: "portland"
+
+  - name: "San Diego"
+    state: "CA"
+    sources:
+      - type: "newspaper"
+        name: "San Diego Union-Tribune"
+        url: "https://www.sandiegouniontribune.com"
+        rss: "https://www.sandiegouniontribune.com/feed/"
+      - type: "reddit"
+        subreddit: "sandiego"
+
+  # Southwest
+  - name: "Phoenix"
+    state: "AZ"
+    sources:
+      - type: "newspaper"
+        name: "Arizona Republic"
+        url: "https://www.azcentral.com"
+        rss: "https://www.azcentral.com/rss/"
+      - type: "reddit"
+        subreddit: "phoenix"
+
+  - name: "Las Vegas"
+    state: "NV"
+    sources:
+      - type: "newspaper"
+        name: "Las Vegas Review-Journal"
+        url: "https://www.reviewjournal.com"
+        rss: "https://www.reviewjournal.com/feed/"
+      - type: "reddit"
+        subreddit: "vegas"
+
+  - name: "Denver"
+    state: "CO"
+    sources:
+      - type: "newspaper"
+        name: "Denver Post"
+        url: "https://www.denverpost.com"
+        rss: "https://www.denverpost.com/feed/"
+      - type: "reddit"
+        subreddit: "denver"
+
+  - name: "Albuquerque"
+    state: "NM"
+    sources:
+      - type: "newspaper"
+        name: "Albuquerque Journal"
+        url: "https://www.abqjournal.com"
+      - type: "reddit"
+        subreddit: "albuquerque"
+
+  - name: "Salt Lake City"
+    state: "UT"
+    sources:
+      - type: "newspaper"
+        name: "Salt Lake Tribune"
+        url: "https://www.sltrib.com"
+        rss: "https://www.sltrib.com/feed/"
+      - type: "reddit"
+        subreddit: "saltlakecity"
+
+  # Texas
+  - name: "Austin"
+    state: "TX"
+    sources:
+      - type: "newspaper"
+        name: "Austin American-Statesman"
+        url: "https://www.statesman.com"
+        rss: "https://www.statesman.com/feed/"
+      - type: "reddit"
+        subreddit: "austin"
+
+  - name: "Dallas"
+    state: "TX"
+    sources:
+      - type: "newspaper"
+        name: "Dallas Morning News"
+        url: "https://www.dallasnews.com"
+        rss: "https://www.dallasnews.com/feed/"
+      - type: "reddit"
+        subreddit: "dallas"
+
+  - name: "Houston"
+    state: "TX"
+    sources:
+      - type: "newspaper"
+        name: "Houston Chronicle"
+        url: "https://www.houstonchronicle.com"
+        rss: "https://www.houstonchronicle.com/rss/"
+      - type: "reddit"
+        subreddit: "houston"
+
+  - name: "San Antonio"
+    state: "TX"
+    sources:
+      - type: "newspaper"
+        name: "San Antonio Express-News"
+        url: "https://www.expressnews.com"
+        rss: "https://www.expressnews.com/rss/"
+      - type: "reddit"
+        subreddit: "sanantonio"
+
+  # Midwest
+  - name: "Chicago"
+    state: "IL"
+    sources:
+      - type: "newspaper"
+        name: "Chicago Tribune"
+        url: "https://www.chicagotribune.com"
+        rss: "https://www.chicagotribune.com/feed/"
+      - type: "reddit"
+        subreddit: "chicago"
+
+  - name: "Detroit"
+    state: "MI"
+    sources:
+      - type: "newspaper"
+        name: "Detroit Free Press"
+        url: "https://www.freep.com"
+        rss: "https://www.freep.com/feed/"
+      - type: "reddit"
+        subreddit: "detroit"
+
+  - name: "Minneapolis"
+    state: "MN"
+    sources:
+      - type: "newspaper"
+        name: "Star Tribune"
+        url: "https://www.startribune.com"
+        rss: "https://www.startribune.com/rss/"
+      - type: "reddit"
+        subreddit: "minneapolis"
+
+  - name: "Milwaukee"
+    state: "WI"
+    sources:
+      - type: "newspaper"
+        name: "Milwaukee Journal Sentinel"
+        url: "https://www.jsonline.com"
+        rss: "https://www.jsonline.com/feed/"
+      - type: "reddit"
+        subreddit: "milwaukee"
+
+  - name: "Cleveland"
+    state: "OH"
+    sources:
+      - type: "newspaper"
+        name: "Cleveland Plain Dealer"
+        url: "https://www.cleveland.com"
+        rss: "https://www.cleveland.com/arc/outboundfeeds/rss/"
+      - type: "reddit"
+        subreddit: "cleveland"
+
+  - name: "Columbus"
+    state: "OH"
+    sources:
+      - type: "newspaper"
+        name: "Columbus Dispatch"
+        url: "https://www.dispatch.com"
+        rss: "https://www.dispatch.com/feed/"
+      - type: "reddit"
+        subreddit: "columbus"
+
+  - name: "Cincinnati"
+    state: "OH"
+    sources:
+      - type: "newspaper"
+        name: "Cincinnati Enquirer"
+        url: "https://www.cincinnati.com"
+        rss: "https://www.cincinnati.com/feed/"
+      - type: "reddit"
+        subreddit: "cincinnati"
+
+  - name: "Indianapolis"
+    state: "IN"
+    sources:
+      - type: "newspaper"
+        name: "Indianapolis Star"
+        url: "https://www.indystar.com"
+        rss: "https://www.indystar.com/feed/"
+      - type: "reddit"
+        subreddit: "indianapolis"
+
+  - name: "St. Louis"
+    state: "MO"
+    sources:
+      - type: "newspaper"
+        name: "St. Louis Post-Dispatch"
+        url: "https://www.stltoday.com"
+        rss: "https://www.stltoday.com/rss/"
+      - type: "reddit"
+        subreddit: "stlouis"
+
+  - name: "Kansas City"
+    state: "MO"
+    sources:
+      - type: "newspaper"
+        name: "Kansas City Star"
+        url: "https://www.kansascity.com"
+        rss: "https://www.kansascity.com/feed/"
+      - type: "reddit"
+        subreddit: "kansascity"
+
+  # East Coast
+  - name: "Boston"
+    state: "MA"
+    sources:
+      - type: "newspaper"
+        name: "Boston Globe"
+        url: "https://www.bostonglobe.com"
+        rss: "https://www.bostonglobe.com/rss"
+      - type: "reddit"
+        subreddit: "boston"
+
+  - name: "New York"
+    state: "NY"
+    sources:
+      - type: "newspaper"
+        name: "New York Daily News"
+        url: "https://www.nydailynews.com"
+        rss: "https://www.nydailynews.com/feed/"
+      - type: "reddit"
+        subreddit: "nyc"
+
+  - name: "Philadelphia"
+    state: "PA"
+    sources:
+      - type: "newspaper"
+        name: "Philadelphia Inquirer"
+        url: "https://www.inquirer.com"
+        rss: "https://www.inquirer.com/feed/"
+      - type: "reddit"
+        subreddit: "philadelphia"
+
+  - name: "Pittsburgh"
+    state: "PA"
+    sources:
+      - type: "newspaper"
+        name: "Pittsburgh Post-Gazette"
+        url: "https://www.post-gazette.com"
+        rss: "https://www.post-gazette.com/rss/"
+      - type: "reddit"
+        subreddit: "pittsburgh"
+
+  - name: "Baltimore"
+    state: "MD"
+    sources:
+      - type: "newspaper"
+        name: "Baltimore Sun"
+        url: "https://www.baltimoresun.com"
+        rss: "https://www.baltimoresun.com/feed/"
+      - type: "reddit"
+        subreddit: "baltimore"
+
+  - name: "Washington"
+    state: "DC"
+    sources:
+      - type: "newspaper"
+        name: "Washington Post"
+        url: "https://www.washingtonpost.com"
+      - type: "reddit"
+        subreddit: "washingtondc"
+
+  # Southeast
+  - name: "Miami"
+    state: "FL"
+    sources:
+      - type: "newspaper"
+        name: "Miami Herald"
+        url: "https://www.miamiherald.com"
+        rss: "https://www.miamiherald.com/feed/"
+      - type: "reddit"
+        subreddit: "miami"
+
+  - name: "Tampa"
+    state: "FL"
+    sources:
+      - type: "newspaper"
+        name: "Tampa Bay Times"
+        url: "https://www.tampabay.com"
+        rss: "https://www.tampabay.com/rss/"
+      - type: "reddit"
+        subreddit: "tampa"
+
+  - name: "Orlando"
+    state: "FL"
+    sources:
+      - type: "newspaper"
+        name: "Orlando Sentinel"
+        url: "https://www.orlandosentinel.com"
+        rss: "https://www.orlandosentinel.com/feed/"
+      - type: "reddit"
+        subreddit: "orlando"
+
+  - name: "Jacksonville"
+    state: "FL"
+    sources:
+      - type: "newspaper"
+        name: "Florida Times-Union"
+        url: "https://www.jacksonville.com"
+        rss: "https://www.jacksonville.com/feed/"
+      - type: "reddit"
+        subreddit: "jacksonville"
+
+  - name: "Atlanta"
+    state: "GA"
+    sources:
+      - type: "newspaper"
+        name: "Atlanta Journal-Constitution"
+        url: "https://www.ajc.com"
+        rss: "https://www.ajc.com/feed/"
+      - type: "reddit"
+        subreddit: "atlanta"
+
+  - name: "Charlotte"
+    state: "NC"
+    sources:
+      - type: "newspaper"
+        name: "Charlotte Observer"
+        url: "https://www.charlotteobserver.com"
+        rss: "https://www.charlotteobserver.com/feed/"
+      - type: "reddit"
+        subreddit: "charlotte"
+
+  - name: "Raleigh"
+    state: "NC"
+    sources:
+      - type: "newspaper"
+        name: "News & Observer"
+        url: "https://www.newsobserver.com"
+        rss: "https://www.newsobserver.com/feed/"
+      - type: "reddit"
+        subreddit: "raleigh"
+
+  - name: "Nashville"
+    state: "TN"
+    sources:
+      - type: "newspaper"
+        name: "The Tennessean"
+        url: "https://www.tennessean.com"
+        rss: "https://www.tennessean.com/feed/"
+      - type: "reddit"
+        subreddit: "nashville"
+
+  - name: "Memphis"
+    state: "TN"
+    sources:
+      - type: "newspaper"
+        name: "Commercial Appeal"
+        url: "https://www.commercialappeal.com"
+        rss: "https://www.commercialappeal.com/feed/"
+      - type: "reddit"
+        subreddit: "memphis"
+
+  - name: "New Orleans"
+    state: "LA"
+    sources:
+      - type: "newspaper"
+        name: "Times-Picayune"
+        url: "https://www.nola.com"
+        rss: "https://www.nola.com/arc/outboundfeeds/rss/"
+      - type: "reddit"
+        subreddit: "neworleans"
+
+  - name: "Birmingham"
+    state: "AL"
+    sources:
+      - type: "newspaper"
+        name: "Birmingham News"
+        url: "https://www.al.com/birmingham/"
+        rss: "https://www.al.com/birmingham/index.ssf/rss.xml"
+      - type: "reddit"
+        subreddit: "birmingham"
+
+  - name: "Louisville"
+    state: "KY"
+    sources:
+      - type: "newspaper"
+        name: "Courier Journal"
+        url: "https://www.courier-journal.com"
+        rss: "https://www.courier-journal.com/feed/"
+      - type: "reddit"
+        subreddit: "louisville"
+
+  # Additional Major Markets
+  - name: "Oklahoma City"
+    state: "OK"
+    sources:
+      - type: "newspaper"
+        name: "The Oklahoman"
+        url: "https://www.oklahoman.com"
+        rss: "https://www.oklahoman.com/feed/"
+      - type: "reddit"
+        subreddit: "okc"
+
+  - name: "Tulsa"
+    state: "OK"
+    sources:
+      - type: "newspaper"
+        name: "Tulsa World"
+        url: "https://www.tulsaworld.com"
+        rss: "https://www.tulsaworld.com/rss/"
+      - type: "reddit"
+        subreddit: "tulsa"
+
+  - name: "Omaha"
+    state: "NE"
+    sources:
+      - type: "newspaper"
+        name: "Omaha World-Herald"
+        url: "https://www.omaha.com"
+        rss: "https://www.omaha.com/rss/"
+      - type: "reddit"
+        subreddit: "omaha"
+
+  - name: "Des Moines"
+    state: "IA"
+    sources:
+      - type: "newspaper"
+        name: "Des Moines Register"
+        url: "https://www.desmoinesregister.com"
+        rss: "https://www.desmoinesregister.com/feed/"
+      - type: "reddit"
+        subreddit: "desmoines"
+
+  - name: "Richmond"
+    state: "VA"
+    sources:
+      - type: "newspaper"
+        name: "Richmond Times-Dispatch"
+        url: "https://www.richmond.com"
+        rss: "https://www.richmond.com/rss/"
+      - type: "reddit"
+        subreddit: "rva"
+
+  - name: "Buffalo"
+    state: "NY"
+    sources:
+      - type: "newspaper"
+        name: "Buffalo News"
+        url: "https://www.buffalonews.com"
+        rss: "https://www.buffalonews.com/feed/"
+      - type: "reddit"
+        subreddit: "buffalo"
+
+  - name: "Rochester"
+    state: "NY"
+    sources:
+      - type: "newspaper"
+        name: "Democrat and Chronicle"
+        url: "https://www.democratandchronicle.com"
+        rss: "https://www.democratandchronicle.com/feed/"
+      - type: "reddit"
+        subreddit: "rochester"
+
+  - name: "Providence"
+    state: "RI"
+    sources:
+      - type: "newspaper"
+        name: "Providence Journal"
+        url: "https://www.providencejournal.com"
+        rss: "https://www.providencejournal.com/feed/"
+      - type: "reddit"
+        subreddit: "providence"
+
+  - name: "Hartford"
+    state: "CT"
+    sources:
+      - type: "newspaper"
+        name: "Hartford Courant"
+        url: "https://www.courant.com"
+        rss: "https://www.courant.com/feed/"
+      - type: "reddit"
+        subreddit: "hartford"
+
+  - name: "Boise"
+    state: "ID"
+    sources:
+      - type: "newspaper"
+        name: "Idaho Statesman"
+        url: "https://www.idahostatesman.com"
+        rss: "https://www.idahostatesman.com/feed/"
+      - type: "reddit"
+        subreddit: "boise"
+
+# National news sources to track for validation
+national_sources:
+  - name: "CNN"
+    url: "https://www.cnn.com"
+    rss: "http://rss.cnn.com/rss/cnn_topstories.rss"
+
+  - name: "New York Times"
+    url: "https://www.nytimes.com"
+    rss: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+
+  - name: "Washington Post"
+    url: "https://www.washingtonpost.com"
+
+  - name: "USA Today"
+    url: "https://www.usatoday.com"
+    rss: "https://www.usatoday.com/rss/"
+
+  - name: "NPR"
+    url: "https://www.npr.org"
+    rss: "https://feeds.npr.org/1001/rss.xml"
+
+  - name: "ABC News"
+    url: "https://abcnews.go.com"
+    rss: "https://abcnews.go.com/abcnews/topstories"
+
+  - name: "NBC News"
+    url: "https://www.nbcnews.com"
+    rss: "https://feeds.nbcnews.com/nbcnews/public/news"
+
+  - name: "CBS News"
+    url: "https://www.cbsnews.com"
+    rss: "https://www.cbsnews.com/latest/rss/main"
